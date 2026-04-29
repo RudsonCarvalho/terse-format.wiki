@@ -125,7 +125,7 @@ For **agentic systems** specifically, the TTC extension addresses a compounding 
 | Title | DOI | Type |
 |-------|-----|------|
 | TERSE Format Specification | [[10.5281/zenodo.19058364](https://doi.org/10.5281/zenodo.19058364)](https://doi.org/10.5281/zenodo.19058364) | Specification |
-| TTC — TERSE Tool Catalog Extension v1.0 | *(pending Zenodo submission)* | Standard |
+| TTC — TERSE Tool Catalog Extension v1.0 | [[10.5281/zenodo.19869007](https://doi.org/10.5281/zenodo.19869007)](https://zenodo.org/records/19869008) | Standard |
 
 ---
 
